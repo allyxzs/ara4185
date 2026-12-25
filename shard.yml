@@ -1,0 +1,10 @@
+name: ara4185
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Gentle Planner for Grieving a Pet — Gentle local planner for grieving a pet with routine, tasks, deadlines and on-device reminders — at your own pace, with no deadline for grief (ARA 4185, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4185:
+    main: src/main.cr
